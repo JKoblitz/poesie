@@ -10,43 +10,43 @@ Im Projektordner ausführen und [die Vorschau](http://localhost:8000/) öffnen.
 python3 -m http.server 8000 --bind 127.0.0.1 --directory src
 ```
 
-## Wörter erzeugen
+## Ordnerstruktur
 
-- `src/app/` enthält die statische Vorschau. Die Auswahl gilt bis zum Neuladen.
-- `src/vocabulary/nouns.txt` enthält eigene Beispiele, pro Zeile ein Substantiv. Beide Bestandteile und das zusammengesetzte Wort eintragen.
-- `src/vocabulary/generate.py` erzeugt `src/data/words.json`. Änderungen an der JSON-Datei werden beim Generieren überschrieben.
+- `src/index.html` und `src/app/` enthalten die mobile Vorschau.
+- `src/data/words.json` ist die gemeinsame Wortliste für die lokale App und GitHub Pages.
+- `src/vocabulary/` enthält Python-Skripte, Tests und kleine Wortlisten.
+- `work/` enthält nur lokale Arbeitsdaten. Git ignoriert diesen Ordner. Die App läuft ohne ihn.
+
+## Spielwortschatz aktualisieren
+
+Die freigegebenen Paare jedes Pakets liegen in `work/chunks/playable/chunk-*.json`, die Bewertungen in `work/chunks/reviewed/`. Die ursprünglichen Pakete liegen direkt unter `work/chunks/`. Die alte Testliste liegt in `work/archive/`.
+
+Zum Aktualisieren alle freigegebenen Pakete lokal bereithalten. Der folgende Befehl ersetzt die gesamte Spieldatei. Bei doppelten Lösungen oder leerer Auswahl bricht er vor dem Schreiben ab.
 
 ```sh
-python3 src/vocabulary/generate.py
+python3 src/vocabulary/combine.py
 python3 -m unittest discover -s src/vocabulary
 ```
 
-## Größere Listen ausprobieren
+Die Wortliste basiert auf [german-nouns von gambolputty](https://github.com/gambolputty/german-nouns) aus dem deutschen Wiktionary und eigenen Ergänzungen. Die Substantive wurden zerlegt, nach Häufigkeit gefiltert, als Spielpaare ausgewählt und gruppiert. Die bearbeitete Wortliste steht unter [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
-Eine lokale UTF-8-Datei mit Grundformen oder CSV (Komma oder Semikolon) verwenden. Beispiel für [german-nouns](https://github.com/gambolputty/german-nouns) (CC BY-SA 4.0, nicht mitgeliefert). Für abweichende Spaltennamen `--column "Spaltenname"` angeben.
-
-```sh
-python3 src/vocabulary/generate.py nouns.csv -o candidates.json
-```
-
-Der Generator prüft beide Teile gegen das Wörterbuch und berücksichtigt häufige Fugen wie in Hund-e-hütte. Stammänderungen wie bei Bücherregal erkennt er nicht zuverlässig. Auch zufällige Zerlegungen sind möglich. Vor der Übernahme größerer Listen Spielbarkeit, Quellen und Lizenz prüfen.
-
-## Nächste Schritte
-
-1. Kandidaten nach Bekanntheit und Erklärbarkeit sortieren und freigeben.
-2. Spielverlauf und Wiederholungsschutz über mehrere Abende speichern.
-3. Eigene Rundensteuerung, Gesten und Teamwertung entwickeln.
-4. Offline-Nutzung und Installation auf dem iPhone testen.
-
-## Wortvorschläge in einem Schritt
-
-Im Projektordner mit Internetzugang ausführen. Die CSV wird nur bei Bedarf geladen. Eine bereits vorhandene Datei namens nouns.csv wird weiterverwendet.
+## Neue Vorschläge vorbereiten
 
 ```sh
 python3 src/vocabulary/candidates.py
+uv run src/vocabulary/filter_words.py
+python3 src/vocabulary/chunk_words.py
 ```
 
-Die Vorschläge landen in `candidates.json`. Die Vorschau verwendet weiterhin nur die geprüfte `src/data/words.json`. Bei Übernahme von german-nouns die Quelle, Lizenz und Änderungen dokumentieren und die Weitergabebedingungen beachten.
+Das erste Skript lädt bei Bedarf `work/nouns.csv` und schreibt `work/candidates.json`. Der letzte Schritt mischt die gefilterten Vorschläge reproduzierbar in Pakete mit bis zu 100 Paaren. Vorhandene Pakete bleiben geschützt. Für eine neue Mischung etwa `--size 100 --seed 7 --output work/alternative` ergänzen.
+
+Für kleine Testlisten schreibt `python3 src/vocabulary/generate.py` standardmäßig nach `work/sample.json`. Eigene TXT- oder CSV-Dateien können als erstes Argument übergeben werden.
+
+uv installiert wordfreq beim ersten Lauf in einer separaten Umgebung. Die Ausgabe `work/filtered.json` enthält pro Lösungswort höchstens ein Grundwort. Die Zipf-Grenzen lassen sich mit `--min-base 3.5` (beide Bestandteile) und `--min-solution 2.0` (Lösung) anpassen. Höhere Werte filtern strenger. Häufigkeit ist nur ein Näherungswert für Bekanntheit.
+
+Der Filter nutzt gewöhnliche Substantive und die eigene Startliste als vertrauenswürdige Ergänzung. Unter drei Buchstaben bleiben nur Ei, Öl und Po. Lösungen dürfen höchstens 16 Zeichen haben. Bei gleicher Trennstelle gewinnt eine direkte Zusammensetzung vor einer gebeugten Form. Fugen werden anhand von Plural und Genitiv geprüft. Mehrdeutige Trennstellen werden verworfen. Dadurch können auch gute Paare verloren gehen.
+
+Ohne Paketinstallation erzeugt `python3 src/vocabulary/filter_words.py --offline` eine separate `work/filtered-offline.json`. Beide Teile müssen dann in nouns.txt oder common.txt stehen. Seltene Zusammensetzungen können dabei erhalten bleiben. Beide Ausgaben sind lokale Vorschläge und werden nicht automatisch veröffentlicht.
 
 ## GitHub Pages
 

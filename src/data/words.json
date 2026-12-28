@@ -1,579 +1,682 @@
 [
   {
-    "word": "Abend",
+    "word": "Abschied",
     "variants": [
-      "Abendbrot"
+      "Abschiedsfeier",
+      "Abschiedsrede",
+      "Abschiedskuss"
     ]
   },
   {
-    "word": "Angst",
+    "word": "Abwehr",
     "variants": [
-      "Angsthase"
+      "Abwehrspieler"
     ]
   },
   {
-    "word": "Apfel",
+    "word": "Alt",
     "variants": [
-      "Apfelbaum",
-      "Apfelkuchen"
+      "Alteisen",
+      "Altstadt",
+      "Altöl"
     ]
   },
   {
-    "word": "Arm",
+    "word": "Amt",
     "variants": [
-      "Armband"
+      "Amtsschimmel"
     ]
   },
   {
-    "word": "Auge",
+    "word": "Atem",
     "variants": [
-      "Augenblick",
-      "Katzenauge"
+      "Atemmaske"
     ]
   },
   {
-    "word": "Bad",
+    "word": "Baby",
     "variants": [
-      "Badewanne"
+      "Babybrei"
     ]
   },
   {
-    "word": "Bahn",
+    "word": "Bar",
     "variants": [
-      "Geisterbahn"
+      "Bargeld"
     ]
   },
   {
-    "word": "Ball",
+    "word": "Bauer",
     "variants": [
-      "Ballkleid",
-      "Fußball",
-      "Schneeball"
-    ]
-  },
-  {
-    "word": "Band",
-    "variants": [
-      "Armband",
-      "Halsband"
-    ]
-  },
-  {
-    "word": "Bauch",
-    "variants": [
-      "Bauchgefühl",
-      "Bauchredner",
-      "Bierbauch"
-    ]
-  },
-  {
-    "word": "Baum",
-    "variants": [
-      "Apfelbaum",
-      "Baumhaus",
-      "Geldbaum"
+      "Bauernsohn",
+      "Bauernbrot"
     ]
   },
   {
     "word": "Berg",
     "variants": [
-      "Eisberg"
+      "Bergtour"
     ]
   },
   {
-    "word": "Bett",
+    "word": "Biene",
     "variants": [
-      "Bettdecke"
+      "Bienenwachs"
     ]
   },
   {
-    "word": "Bier",
+    "word": "Blau",
     "variants": [
-      "Bierbauch"
+      "Blaulicht"
     ]
   },
   {
-    "word": "Blick",
+    "word": "Blut",
     "variants": [
-      "Augenblick"
+      "Blutabnahme",
+      "Blutmond",
+      "Blutgruppe"
     ]
   },
   {
-    "word": "Boot",
+    "word": "Brand",
     "variants": [
-      "Hausboot"
+      "Brandbrief"
     ]
   },
   {
-    "word": "Brille",
+    "word": "Bruch",
     "variants": [
-      "Sonnenbrille"
+      "Bruchlandung"
     ]
   },
   {
-    "word": "Brot",
+    "word": "Brücke",
     "variants": [
-      "Abendbrot",
-      "Brotkorb",
-      "Käsebrot"
+      "Brückenbauer",
+      "Brückentag"
     ]
   },
   {
-    "word": "Bär",
+    "word": "Büro",
     "variants": [
-      "Bärenhunger",
-      "Eisbär",
-      "Nasenbär"
+      "Büroarbeit",
+      "Bürostuhl"
     ]
   },
   {
-    "word": "Bürste",
+    "word": "Chat",
     "variants": [
-      "Zahnbürste"
+      "Chatbot"
     ]
   },
   {
-    "word": "Decke",
+    "word": "Chor",
     "variants": [
-      "Bettdecke"
+      "Chorleiterin",
+      "Chorsänger"
     ]
   },
   {
-    "word": "Ei",
+    "word": "Cocktail",
     "variants": [
-      "Eierkopf",
-      "Eisberg",
-      "Eisbär",
-      "Eiszeit"
+      "Cocktailbar",
+      "Cocktailkleid"
     ]
   },
   {
-    "word": "Eis",
+    "word": "Curry",
     "variants": [
-      "Eisberg",
-      "Eisbär",
-      "Eiszeit"
+      "Currypulver"
     ]
   },
   {
-    "word": "Elefant",
+    "word": "Dach",
     "variants": [
-      "Elefantenfuß"
+      "Dachbalken",
+      "Dachstuhl"
     ]
   },
   {
-    "word": "Ente",
+    "word": "Druck",
     "variants": [
-      "Ententeich"
+      "Druckluft",
+      "Druckverband",
+      "Druckausgleich"
+    ]
+  },
+  {
+    "word": "Döner",
+    "variants": [
+      "Dönerbude"
     ]
   },
   {
     "word": "Esel",
     "variants": [
-      "Eselsohr"
+      "Eselsbrücke"
     ]
   },
   {
-    "word": "Fisch",
+    "word": "Fahrer",
     "variants": [
-      "Fischstäbchen"
+      "Fahrerflucht"
     ]
   },
   {
-    "word": "Flasche",
+    "word": "Fall",
     "variants": [
-      "Flaschenpost"
-    ]
-  },
-  {
-    "word": "Floh",
-    "variants": [
-      "Flohmarkt"
+      "Falltür"
     ]
   },
   {
     "word": "Fuß",
     "variants": [
-      "Elefantenfuß",
-      "Fußball"
+      "Fußpflege",
+      "Fußboden",
+      "Fußmassage",
+      "Fußpilz"
+    ]
+  },
+  {
+    "word": "Fußball",
+    "variants": [
+      "Fußballgott",
+      "Fußballtrainer",
+      "Fußballspieler"
+    ]
+  },
+  {
+    "word": "Gedanken",
+    "variants": [
+      "Gedankenlesen"
     ]
   },
   {
     "word": "Gefühl",
     "variants": [
-      "Bauchgefühl"
+      "Gefühlsausbruch"
     ]
   },
   {
-    "word": "Geist",
+    "word": "Gehirn",
     "variants": [
-      "Geisterbahn"
+      "Gehirnwäsche"
     ]
   },
   {
     "word": "Geld",
     "variants": [
-      "Geldbaum"
+      "Geldschein"
     ]
   },
   {
-    "word": "Glas",
+    "word": "Gericht",
     "variants": [
-      "Glashaus",
-      "Wasserglas"
+      "Gerichtstermin"
     ]
   },
   {
-    "word": "Glück",
+    "word": "Gesetz",
     "variants": [
-      "Glückspilz"
+      "Gesetzbuch",
+      "Gesetzeslücke"
     ]
   },
   {
-    "word": "Hals",
+    "word": "Golf",
     "variants": [
-      "Halsband"
+      "Golfturnier",
+      "Golfstrom",
+      "Golfschläger"
+    ]
+  },
+  {
+    "word": "Grün",
+    "variants": [
+      "Grünfläche",
+      "Gründonnerstag",
+      "Grünzeug"
     ]
   },
   {
     "word": "Hand",
     "variants": [
-      "Handschuh"
-    ]
-  },
-  {
-    "word": "Hase",
-    "variants": [
-      "Angsthase"
+      "Handschlag",
+      "Handzeichen",
+      "Handlauf"
     ]
   },
   {
     "word": "Haus",
     "variants": [
-      "Baumhaus",
-      "Glashaus",
-      "Hausboot",
-      "Haustier",
-      "Vogelhaus"
+      "Hauswand",
+      "Hauslehrer"
     ]
   },
   {
-    "word": "Herz",
+    "word": "Hotel",
     "variants": [
-      "Herzschlag"
+      "Hotellobby",
+      "Hoteldirektor",
+      "Hotelbar",
+      "Hotelbesitzer"
     ]
   },
   {
-    "word": "Himmel",
+    "word": "Katastrophe",
     "variants": [
-      "Himmelsleiter"
+      "Katastrophenfilm"
     ]
   },
   {
-    "word": "Hund",
+    "word": "Keller",
     "variants": [
-      "Hundehütte",
-      "Schweinehund"
+      "Kellerwohnung",
+      "Kellertür",
+      "Kellertreppe",
+      "Kellermeister"
     ]
   },
   {
-    "word": "Hunger",
+    "word": "Kindergarten",
     "variants": [
-      "Bärenhunger"
+      "Kindergartenkind"
     ]
   },
   {
-    "word": "Hütte",
+    "word": "Klo",
     "variants": [
-      "Hundehütte"
+      "Kloschüssel"
     ]
   },
   {
-    "word": "Kaffee",
+    "word": "Kohle",
     "variants": [
-      "Kaffeetasse"
+      "Kohlenstaub"
     ]
   },
   {
-    "word": "Kappe",
+    "word": "Konzert",
     "variants": [
-      "Radkappe"
-    ]
-  },
-  {
-    "word": "Karton",
-    "variants": [
-      "Schuhkarton"
-    ]
-  },
-  {
-    "word": "Katze",
-    "variants": [
-      "Katzenauge"
-    ]
-  },
-  {
-    "word": "Kino",
-    "variants": [
-      "Kopfkino"
-    ]
-  },
-  {
-    "word": "Kissen",
-    "variants": [
-      "Kopfkissen"
-    ]
-  },
-  {
-    "word": "Kleid",
-    "variants": [
-      "Ballkleid"
-    ]
-  },
-  {
-    "word": "Kopf",
-    "variants": [
-      "Eierkopf",
-      "Kopfkino",
-      "Kopfkissen"
-    ]
-  },
-  {
-    "word": "Korb",
-    "variants": [
-      "Brotkorb"
+      "Konzertflügel"
     ]
   },
   {
     "word": "Kuchen",
     "variants": [
-      "Apfelkuchen"
+      "Kuchenform",
+      "Kuchenverkauf",
+      "Kuchenteig"
     ]
   },
   {
-    "word": "Käse",
+    "word": "Kunst",
     "variants": [
-      "Käsebrot"
+      "Kunstmuseum",
+      "Kunstwerk",
+      "Kunststudentin",
+      "Kunstlehrerin"
     ]
   },
   {
-    "word": "Leiter",
+    "word": "Laden",
     "variants": [
-      "Himmelsleiter"
+      "Ladentür",
+      "Ladentisch",
+      "Ladeninhaber"
     ]
   },
   {
-    "word": "Licht",
+    "word": "Land",
     "variants": [
-      "Mondlicht",
-      "Sonnenlicht"
+      "Landspitze",
+      "Landwirt"
     ]
   },
   {
-    "word": "Loch",
+    "word": "Leser",
     "variants": [
-      "Mauseloch"
+      "Leserbrief"
     ]
   },
   {
-    "word": "Markt",
+    "word": "Lied",
     "variants": [
-      "Flohmarkt"
+      "Liederbuch"
     ]
   },
   {
-    "word": "Maus",
+    "word": "Morgen",
     "variants": [
-      "Mauseloch"
+      "Morgenlicht",
+      "Morgenrot"
     ]
   },
   {
-    "word": "Meer",
+    "word": "Mund",
     "variants": [
-      "Meerschwein"
+      "Mundwinkel"
     ]
   },
   {
-    "word": "Mond",
+    "word": "Müll",
     "variants": [
-      "Mondlicht"
+      "Müllhaufen",
+      "Müllbeutel",
+      "Müllverbrennung",
+      "Mülltüte"
     ]
   },
   {
-    "word": "Nase",
+    "word": "Obst",
     "variants": [
-      "Nasenbär"
+      "Obstschale",
+      "Obstkuchen",
+      "Obsthändler"
     ]
   },
   {
-    "word": "Ohr",
+    "word": "Paprika",
     "variants": [
-      "Eselsohr",
-      "Ohrwurm"
+      "Paprikapulver"
     ]
   },
   {
-    "word": "Pech",
+    "word": "Person",
     "variants": [
-      "Pechvogel"
+      "Personenschutz"
     ]
   },
   {
-    "word": "Pferd",
+    "word": "Pfeffer",
     "variants": [
-      "Pferdeschwanz"
+      "Pfefferkorn",
+      "Pfefferkuchen"
     ]
   },
   {
-    "word": "Pilz",
+    "word": "Pilot",
     "variants": [
-      "Glückspilz"
+      "Pilotprojekt"
     ]
   },
   {
-    "word": "Post",
+    "word": "Plastik",
     "variants": [
-      "Flaschenpost"
+      "Plastikbecher",
+      "Plastikflasche",
+      "Plastikmüll"
     ]
   },
   {
-    "word": "Rad",
+    "word": "Poesie",
     "variants": [
-      "Radkappe"
+      "Poesiealbum"
     ]
   },
   {
-    "word": "Redner",
+    "word": "Pop",
     "variants": [
-      "Bauchredner"
+      "Popstar"
     ]
   },
   {
-    "word": "Regen",
+    "word": "Puppe",
     "variants": [
-      "Regenwurm"
+      "Puppenspieler",
+      "Puppenhaus",
+      "Puppentheater"
     ]
   },
   {
-    "word": "Sand",
+    "word": "Realität",
     "variants": [
-      "Sanduhr"
+      "Realitätscheck"
     ]
   },
   {
-    "word": "Schlag",
+    "word": "Rolle",
     "variants": [
-      "Herzschlag"
+      "Rollentausch",
+      "Rollenspiel"
     ]
   },
   {
-    "word": "Schnee",
+    "word": "Sahne",
     "variants": [
-      "Schneeball"
+      "Sahnetorte"
+    ]
+  },
+  {
+    "word": "Salat",
+    "variants": [
+      "Salatbar"
+    ]
+  },
+  {
+    "word": "Schlaf",
+    "variants": [
+      "Schlafzimmer",
+      "Schlafrock",
+      "Schlafmangel",
+      "Schlafanzug"
+    ]
+  },
+  {
+    "word": "Schmutz",
+    "variants": [
+      "Schmutzwäsche",
+      "Schmutzwasser"
+    ]
+  },
+  {
+    "word": "Schnitt",
+    "variants": [
+      "Schnittpunkt"
     ]
   },
   {
     "word": "Schuh",
     "variants": [
-      "Handschuh",
-      "Schuhkarton"
-    ]
-  },
-  {
-    "word": "Schwanz",
-    "variants": [
-      "Pferdeschwanz"
+      "Schuhkarton",
+      "Schuhschrank",
+      "Schuhgeschäft"
     ]
   },
   {
     "word": "Schwein",
     "variants": [
-      "Meerschwein",
-      "Schweinehund",
-      "Wasserschwein"
+      "Schweinestall",
+      "Schweinebauch"
+    ]
+  },
+  {
+    "word": "Seele",
+    "variants": [
+      "Seelenruhe"
+    ]
+  },
+  {
+    "word": "Ski",
+    "variants": [
+      "Skilehrer",
+      "Skifliegen",
+      "Skipass",
+      "Skifahrer"
     ]
   },
   {
     "word": "Sonne",
     "variants": [
-      "Sonnenbrille",
-      "Sonnenlicht"
+      "Sonnengott",
+      "Sonnenblume",
+      "Sonnenenergie"
     ]
   },
   {
-    "word": "Stein",
+    "word": "Spam",
     "variants": [
-      "Steinzeit"
+      "Spamfilter"
     ]
   },
   {
-    "word": "Stäbchen",
+    "word": "Spiegel",
     "variants": [
-      "Fischstäbchen"
+      "Spiegelei",
+      "Spiegelbild",
+      "Spiegelschrank"
     ]
   },
   {
-    "word": "Tasse",
+    "word": "Spiel",
     "variants": [
-      "Kaffeetasse"
+      "Spieltrieb",
+      "Spielzug"
     ]
   },
   {
-    "word": "Teich",
+    "word": "Spitz",
     "variants": [
-      "Ententeich"
+      "Spitzbart",
+      "Spitzmaus",
+      "Spitzname"
+    ]
+  },
+  {
+    "word": "Sport",
+    "variants": [
+      "Sporttasche"
+    ]
+  },
+  {
+    "word": "Streaming",
+    "variants": [
+      "Streamingdienst"
+    ]
+  },
+  {
+    "word": "Tag",
+    "variants": [
+      "Tagesgespräch",
+      "Tageslicht"
+    ]
+  },
+  {
+    "word": "Terrasse",
+    "variants": [
+      "Terrassentür"
+    ]
+  },
+  {
+    "word": "Ticket",
+    "variants": [
+      "Ticketschalter"
+    ]
+  },
+  {
+    "word": "Tief",
+    "variants": [
+      "Tiefflieger"
     ]
   },
   {
     "word": "Tier",
     "variants": [
-      "Haustier"
+      "Tierpfleger",
+      "Tierfutter",
+      "Tierklinik",
+      "Tierreich"
     ]
   },
   {
-    "word": "Uhr",
+    "word": "Ton",
     "variants": [
-      "Sanduhr"
+      "Tonleiter",
+      "Tonaufnahme",
+      "Tonband"
     ]
   },
   {
-    "word": "Vogel",
+    "word": "Topf",
     "variants": [
-      "Pechvogel",
-      "Vogelhaus"
+      "Topfpflanze"
     ]
   },
   {
-    "word": "Wanne",
+    "word": "Trommel",
     "variants": [
-      "Badewanne"
+      "Trommelwirbel"
+    ]
+  },
+  {
+    "word": "Verband",
+    "variants": [
+      "Verbandskasten"
+    ]
+  },
+  {
+    "word": "Wald",
+    "variants": [
+      "Waldlauf",
+      "Waldarbeiter",
+      "Waldhaus"
+    ]
+  },
+  {
+    "word": "Wappen",
+    "variants": [
+      "Wappentier"
     ]
   },
   {
     "word": "Wasser",
     "variants": [
-      "Wasserglas",
-      "Wasserschwein"
+      "Wasserball",
+      "Wasserdampf",
+      "Wassergraben",
+      "Wasserträger"
+    ]
+  },
+  {
+    "word": "West",
+    "variants": [
+      "Westküste"
+    ]
+  },
+  {
+    "word": "Winter",
+    "variants": [
+      "Winterquartier",
+      "Wintermantel",
+      "Wintersportler"
+    ]
+  },
+  {
+    "word": "Woche",
+    "variants": [
+      "Wochenbeginn"
     ]
   },
   {
     "word": "Wurm",
     "variants": [
-      "Ohrwurm",
-      "Regenwurm"
-    ]
-  },
-  {
-    "word": "Zahn",
-    "variants": [
-      "Zahnbürste"
+      "Wurmloch"
     ]
   },
   {
     "word": "Zeit",
     "variants": [
-      "Eiszeit",
-      "Steinzeit"
+      "Zeitumstellung",
+      "Zeitstrafe",
+      "Zeitlupe"
+    ]
+  },
+  {
+    "word": "Zug",
+    "variants": [
+      "Zugbegleiter",
+      "Zugverbindung"
     ]
   }
 ]

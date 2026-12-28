@@ -3,14 +3,14 @@
 import json
 from urllib.request import urlopen
 
-from generate import HERE, generate, read_words
+from generate import HERE, WORK, generate, read_words
 
 URL = "https://raw.githubusercontent.com/gambolputty/german-nouns/main/german_nouns/nouns.csv"
-ROOT = HERE.parents[1]
 
 
 def main():
-    source = ROOT / "nouns.csv"
+    WORK.mkdir(exist_ok=True)
+    source = WORK / "nouns.csv"
     try:
         if not source.exists():
             print("Lade german-nouns (CC BY-SA 4.0) …")
@@ -25,7 +25,7 @@ def main():
         groups = generate(words)
         if not groups:
             raise ValueError("Keine Paare gefunden. Bitte CSV prüfen.")
-        target = ROOT / "candidates.json"
+        target = WORK / "candidates.json"
         target.write_text(json.dumps(groups, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         print(f"{len(groups)} Grundwörter, {sum(len(g['variants']) for g in groups)} Paare → {target}")
     except (OSError, ValueError) as error:

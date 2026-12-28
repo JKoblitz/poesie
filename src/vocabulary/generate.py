@@ -8,6 +8,7 @@ from pathlib import Path
 from unicodedata import normalize
 
 HERE = Path(__file__).resolve().parent
+WORK = HERE.parents[1] / "work"
 LINKS = ("", "s", "es", "n", "en", "e", "er", "ens")
 
 
@@ -54,7 +55,7 @@ def main():
     parser.add_argument("--column", help="CSV-Spalte mit den Grundformen")
     parser.add_argument("-o", "--output", type=Path)
     args = parser.parse_args()
-    output = args.output or HERE.parent / "data" / "words.json"
+    output = args.output or WORK / "sample.json"
     try:
         groups = generate(read_words(args.source, args.column))
         if not groups:

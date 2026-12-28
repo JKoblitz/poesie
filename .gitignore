@@ -3,6 +3,4 @@ __pycache__/
 .venv/
 node_modules/
 dist/
-/nouns.csv
-/candidates.json
-/src/data/words copy.json
+/work/
