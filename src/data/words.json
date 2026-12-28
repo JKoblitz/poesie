@@ -1,0 +1,579 @@
+[
+  {
+    "word": "Abend",
+    "variants": [
+      "Abendbrot"
+    ]
+  },
+  {
+    "word": "Angst",
+    "variants": [
+      "Angsthase"
+    ]
+  },
+  {
+    "word": "Apfel",
+    "variants": [
+      "Apfelbaum",
+      "Apfelkuchen"
+    ]
+  },
+  {
+    "word": "Arm",
+    "variants": [
+      "Armband"
+    ]
+  },
+  {
+    "word": "Auge",
+    "variants": [
+      "Augenblick",
+      "Katzenauge"
+    ]
+  },
+  {
+    "word": "Bad",
+    "variants": [
+      "Badewanne"
+    ]
+  },
+  {
+    "word": "Bahn",
+    "variants": [
+      "Geisterbahn"
+    ]
+  },
+  {
+    "word": "Ball",
+    "variants": [
+      "Ballkleid",
+      "Fußball",
+      "Schneeball"
+    ]
+  },
+  {
+    "word": "Band",
+    "variants": [
+      "Armband",
+      "Halsband"
+    ]
+  },
+  {
+    "word": "Bauch",
+    "variants": [
+      "Bauchgefühl",
+      "Bauchredner",
+      "Bierbauch"
+    ]
+  },
+  {
+    "word": "Baum",
+    "variants": [
+      "Apfelbaum",
+      "Baumhaus",
+      "Geldbaum"
+    ]
+  },
+  {
+    "word": "Berg",
+    "variants": [
+      "Eisberg"
+    ]
+  },
+  {
+    "word": "Bett",
+    "variants": [
+      "Bettdecke"
+    ]
+  },
+  {
+    "word": "Bier",
+    "variants": [
+      "Bierbauch"
+    ]
+  },
+  {
+    "word": "Blick",
+    "variants": [
+      "Augenblick"
+    ]
+  },
+  {
+    "word": "Boot",
+    "variants": [
+      "Hausboot"
+    ]
+  },
+  {
+    "word": "Brille",
+    "variants": [
+      "Sonnenbrille"
+    ]
+  },
+  {
+    "word": "Brot",
+    "variants": [
+      "Abendbrot",
+      "Brotkorb",
+      "Käsebrot"
+    ]
+  },
+  {
+    "word": "Bär",
+    "variants": [
+      "Bärenhunger",
+      "Eisbär",
+      "Nasenbär"
+    ]
+  },
+  {
+    "word": "Bürste",
+    "variants": [
+      "Zahnbürste"
+    ]
+  },
+  {
+    "word": "Decke",
+    "variants": [
+      "Bettdecke"
+    ]
+  },
+  {
+    "word": "Ei",
+    "variants": [
+      "Eierkopf",
+      "Eisberg",
+      "Eisbär",
+      "Eiszeit"
+    ]
+  },
+  {
+    "word": "Eis",
+    "variants": [
+      "Eisberg",
+      "Eisbär",
+      "Eiszeit"
+    ]
+  },
+  {
+    "word": "Elefant",
+    "variants": [
+      "Elefantenfuß"
+    ]
+  },
+  {
+    "word": "Ente",
+    "variants": [
+      "Ententeich"
+    ]
+  },
+  {
+    "word": "Esel",
+    "variants": [
+      "Eselsohr"
+    ]
+  },
+  {
+    "word": "Fisch",
+    "variants": [
+      "Fischstäbchen"
+    ]
+  },
+  {
+    "word": "Flasche",
+    "variants": [
+      "Flaschenpost"
+    ]
+  },
+  {
+    "word": "Floh",
+    "variants": [
+      "Flohmarkt"
+    ]
+  },
+  {
+    "word": "Fuß",
+    "variants": [
+      "Elefantenfuß",
+      "Fußball"
+    ]
+  },
+  {
+    "word": "Gefühl",
+    "variants": [
+      "Bauchgefühl"
+    ]
+  },
+  {
+    "word": "Geist",
+    "variants": [
+      "Geisterbahn"
+    ]
+  },
+  {
+    "word": "Geld",
+    "variants": [
+      "Geldbaum"
+    ]
+  },
+  {
+    "word": "Glas",
+    "variants": [
+      "Glashaus",
+      "Wasserglas"
+    ]
+  },
+  {
+    "word": "Glück",
+    "variants": [
+      "Glückspilz"
+    ]
+  },
+  {
+    "word": "Hals",
+    "variants": [
+      "Halsband"
+    ]
+  },
+  {
+    "word": "Hand",
+    "variants": [
+      "Handschuh"
+    ]
+  },
+  {
+    "word": "Hase",
+    "variants": [
+      "Angsthase"
+    ]
+  },
+  {
+    "word": "Haus",
+    "variants": [
+      "Baumhaus",
+      "Glashaus",
+      "Hausboot",
+      "Haustier",
+      "Vogelhaus"
+    ]
+  },
+  {
+    "word": "Herz",
+    "variants": [
+      "Herzschlag"
+    ]
+  },
+  {
+    "word": "Himmel",
+    "variants": [
+      "Himmelsleiter"
+    ]
+  },
+  {
+    "word": "Hund",
+    "variants": [
+      "Hundehütte",
+      "Schweinehund"
+    ]
+  },
+  {
+    "word": "Hunger",
+    "variants": [
+      "Bärenhunger"
+    ]
+  },
+  {
+    "word": "Hütte",
+    "variants": [
+      "Hundehütte"
+    ]
+  },
+  {
+    "word": "Kaffee",
+    "variants": [
+      "Kaffeetasse"
+    ]
+  },
+  {
+    "word": "Kappe",
+    "variants": [
+      "Radkappe"
+    ]
+  },
+  {
+    "word": "Karton",
+    "variants": [
+      "Schuhkarton"
+    ]
+  },
+  {
+    "word": "Katze",
+    "variants": [
+      "Katzenauge"
+    ]
+  },
+  {
+    "word": "Kino",
+    "variants": [
+      "Kopfkino"
+    ]
+  },
+  {
+    "word": "Kissen",
+    "variants": [
+      "Kopfkissen"
+    ]
+  },
+  {
+    "word": "Kleid",
+    "variants": [
+      "Ballkleid"
+    ]
+  },
+  {
+    "word": "Kopf",
+    "variants": [
+      "Eierkopf",
+      "Kopfkino",
+      "Kopfkissen"
+    ]
+  },
+  {
+    "word": "Korb",
+    "variants": [
+      "Brotkorb"
+    ]
+  },
+  {
+    "word": "Kuchen",
+    "variants": [
+      "Apfelkuchen"
+    ]
+  },
+  {
+    "word": "Käse",
+    "variants": [
+      "Käsebrot"
+    ]
+  },
+  {
+    "word": "Leiter",
+    "variants": [
+      "Himmelsleiter"
+    ]
+  },
+  {
+    "word": "Licht",
+    "variants": [
+      "Mondlicht",
+      "Sonnenlicht"
+    ]
+  },
+  {
+    "word": "Loch",
+    "variants": [
+      "Mauseloch"
+    ]
+  },
+  {
+    "word": "Markt",
+    "variants": [
+      "Flohmarkt"
+    ]
+  },
+  {
+    "word": "Maus",
+    "variants": [
+      "Mauseloch"
+    ]
+  },
+  {
+    "word": "Meer",
+    "variants": [
+      "Meerschwein"
+    ]
+  },
+  {
+    "word": "Mond",
+    "variants": [
+      "Mondlicht"
+    ]
+  },
+  {
+    "word": "Nase",
+    "variants": [
+      "Nasenbär"
+    ]
+  },
+  {
+    "word": "Ohr",
+    "variants": [
+      "Eselsohr",
+      "Ohrwurm"
+    ]
+  },
+  {
+    "word": "Pech",
+    "variants": [
+      "Pechvogel"
+    ]
+  },
+  {
+    "word": "Pferd",
+    "variants": [
+      "Pferdeschwanz"
+    ]
+  },
+  {
+    "word": "Pilz",
+    "variants": [
+      "Glückspilz"
+    ]
+  },
+  {
+    "word": "Post",
+    "variants": [
+      "Flaschenpost"
+    ]
+  },
+  {
+    "word": "Rad",
+    "variants": [
+      "Radkappe"
+    ]
+  },
+  {
+    "word": "Redner",
+    "variants": [
+      "Bauchredner"
+    ]
+  },
+  {
+    "word": "Regen",
+    "variants": [
+      "Regenwurm"
+    ]
+  },
+  {
+    "word": "Sand",
+    "variants": [
+      "Sanduhr"
+    ]
+  },
+  {
+    "word": "Schlag",
+    "variants": [
+      "Herzschlag"
+    ]
+  },
+  {
+    "word": "Schnee",
+    "variants": [
+      "Schneeball"
+    ]
+  },
+  {
+    "word": "Schuh",
+    "variants": [
+      "Handschuh",
+      "Schuhkarton"
+    ]
+  },
+  {
+    "word": "Schwanz",
+    "variants": [
+      "Pferdeschwanz"
+    ]
+  },
+  {
+    "word": "Schwein",
+    "variants": [
+      "Meerschwein",
+      "Schweinehund",
+      "Wasserschwein"
+    ]
+  },
+  {
+    "word": "Sonne",
+    "variants": [
+      "Sonnenbrille",
+      "Sonnenlicht"
+    ]
+  },
+  {
+    "word": "Stein",
+    "variants": [
+      "Steinzeit"
+    ]
+  },
+  {
+    "word": "Stäbchen",
+    "variants": [
+      "Fischstäbchen"
+    ]
+  },
+  {
+    "word": "Tasse",
+    "variants": [
+      "Kaffeetasse"
+    ]
+  },
+  {
+    "word": "Teich",
+    "variants": [
+      "Ententeich"
+    ]
+  },
+  {
+    "word": "Tier",
+    "variants": [
+      "Haustier"
+    ]
+  },
+  {
+    "word": "Uhr",
+    "variants": [
+      "Sanduhr"
+    ]
+  },
+  {
+    "word": "Vogel",
+    "variants": [
+      "Pechvogel",
+      "Vogelhaus"
+    ]
+  },
+  {
+    "word": "Wanne",
+    "variants": [
+      "Badewanne"
+    ]
+  },
+  {
+    "word": "Wasser",
+    "variants": [
+      "Wasserglas",
+      "Wasserschwein"
+    ]
+  },
+  {
+    "word": "Wurm",
+    "variants": [
+      "Ohrwurm",
+      "Regenwurm"
+    ]
+  },
+  {
+    "word": "Zahn",
+    "variants": [
+      "Zahnbürste"
+    ]
+  },
+  {
+    "word": "Zeit",
+    "variants": [
+      "Eiszeit",
+      "Steinzeit"
+    ]
+  }
+]
