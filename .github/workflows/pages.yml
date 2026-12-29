@@ -1,4 +1,4 @@
-name: Wortvorschau auf GitHub Pages
+name: Poesie auf GitHub Pages
 on:
   push:
     branches: [main]
@@ -15,14 +15,21 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
+      - run: node --test tests/game.test.mjs
       - run: python3 -m unittest discover -s src/vocabulary
-      - run: |
-          mkdir -p dist/app dist/data
-          cp src/index.html dist/
-          cp src/app/main.js src/app/style.css dist/app/
+      - name: Spiel und Wortvorschau zusammenstellen
+        run: |
+          mkdir -p dist/data
+          cp src/index.html src/woerter.html dist/
+          cp -R src/app dist/app
           cp src/data/words.json dist/data/
-      - uses: actions/upload-pages-artifact@v4
+          cp -R src/assets dist/assets
+          test -s dist/app/vendor/vue.js
+          test -s dist/assets/branding/logo.webp
+          node --check --input-type=module < dist/app/main.js
+          node --check --input-type=module < dist/app/store.js
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: dist
 
@@ -37,4 +44,4 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5

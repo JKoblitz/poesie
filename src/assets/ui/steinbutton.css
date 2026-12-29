@@ -1,0 +1,48 @@
+.steinbutton {
+  --stein: #006a62;
+  --schrift: #fff3d4;
+  position: relative;
+  isolation: isolate;
+  box-sizing: border-box;
+  min-width: 48px;
+  min-height: 56px;
+  padding: 10px 22px 17px;
+  border: 0;
+  background: transparent;
+  color: var(--schrift);
+  font: 400 22px/1.1 var(--font-display, system-ui);
+  text-shadow: 0 2px 2px #1e080c66;
+  filter: drop-shadow(0 4px 2px #210e0b66);
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: transform 90ms, filter 90ms;
+}
+.steinbutton::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+  background: var(--stein);
+  border: 24px solid transparent;
+  border-image: url("steinbutton.svg") 24 fill / 24px stretch;
+  clip-path: polygon(0 17px, 14px 2px, 21px 0, calc(100% - 15px) 0,
+    100% 15px, 100% calc(100% - 15px), calc(100% - 15px) 100%,
+    17px 100%, 0 calc(100% - 13px));
+}
+.steinbutton.ton { --stein: #8d3926; }
+.steinbutton.sand { --stein: #f2bf88; --schrift: #402014; text-shadow: none; }
+.steinbutton.symbol { padding-inline: 8px; width: 58px; }
+@media (hover: hover) {
+  .steinbutton:hover:enabled { filter: brightness(1.13) drop-shadow(0 4px 2px #210e0b66); }
+}
+.steinbutton:focus-visible { outline: 3px solid #ffdc72; outline-offset: 3px; border-radius: 14px; }
+.steinbutton:active:enabled, .steinbutton.gedrueckt {
+  transform: translateY(4px);
+  filter: brightness(.9) drop-shadow(0 1px 1px #210e0b66);
+}
+.steinbutton:active:enabled::before, .steinbutton.gedrueckt::before { bottom: 4px; }
+.steinbutton:disabled { filter: grayscale(.85); opacity: .63; cursor: default; }
+@media (prefers-reduced-motion: reduce) {
+  .steinbutton { transition: none; }
+}

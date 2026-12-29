@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360">
+  <title>Sandstein · 360 × 360 · Schnitt 56 px von jeder Seite</title>
+  <defs>
+    <linearGradient id="stone" x1="0" y1="0" x2="0.14" y2="1">
+      <stop stop-color="#ffe7bc"/><stop offset=".58" stop-color="#ffdaaa"/><stop offset="1" stop-color="#fac48b"/>
+    </linearGradient>
+    <linearGradient id="base" x2="0" y2="1">
+      <stop stop-color="#e4a36a"/><stop offset="1" stop-color="#a44d2d"/>
+    </linearGradient>
+  </defs>
+  <g id="Sockel">
+    <path fill="url(#base)" d="M1 51 24 17 314 8 357 44 359 310 350 339 323 358 48 359 18 347 2 325Z"/>
+    <path fill="#c56d41" d="M2 308 18 335 48 343 48 359 18 347 2 325Z"/>
+    <path fill="#8f442d" d="M314 345 346 321 359 310 350 339 323 358Z"/>
+    <path fill="#db8249" d="M48 342 314 338 323 358 301 351 61 354 48 359Z"/>
+  </g>
+  <g id="Bruchkanten">
+    <path fill="#edab72" d="M1 51 13 27 38 6 54 3 304 3 320 1 338 10 356 35 359 53 359 310 346 330 314 346 46 346 17 336 1 309Z"/>
+    <path fill="#fff3cd" d="M1 51 13 27 38 6 54 3 304 3 320 1 338 10 356 35 318 24 44 24Z"/>
+    <path fill="#f2bc86" d="M1 51 13 27 44 17 27 47 15 67 15 298 1 309Z"/>
+    <path fill="#ffdfaa" d="M13 27 38 6 54 3 33 23 23 43Z"/>
+    <path fill="#fff6d8" d="M13 27 38 6 24 31 1 51Z"/>
+    <path fill="#ffd49a" d="M43 14 54 6 304 6 325 23 41 28Z"/>
+    <path fill="#f5b577" d="M304 6 320 1 338 10 330 30Z"/>
+    <path fill="#d78a56" d="M338 10 356 35 359 53 341 42 326 22Z"/>
+    <path fill="#f9c58d" d="M339 36 359 53 359 306 333 317Z"/>
+    <path fill="#df945a" d="M352 49 359 53 359 310 350 318Z"/>
+    <path fill="#ffe4ae" d="M1 51 17 41 18 312 4 299Z"/>
+    <path fill="#c47b4c" d="M1 309 15 295 30 314 17 336Z"/>
+    <path fill="#ec9a5d" d="M17 336 30 305 58 324 46 346Z"/>
+    <path fill="#ffd096" d="M17 336 29 314 51 325Z"/>
+    <path fill="#db8950" d="M46 346 53 323 308 324 314 346Z"/>
+    <path fill="#ffbd79" d="M46 346 53 320 308 324 314 346 298 338 62 338Z"/>
+    <path fill="#ba663e" d="M314 346 303 322 359 310 346 330Z"/>
+    <path fill="#e69459" d="M314 346 340 297 359 310 328 324Z"/>
+  </g>
+  <g id="Schreibflaeche">
+    <path fill="url(#stone)" d="M16 53 32 27 52 15 303 15 324 21 344 52 344 304 329 318 306 330 52 330 28 318 16 302Z"/>
+    <path fill="#ffedc8" d="M32 27 52 15 37 31 21 46Z"/>
+    <path fill="#f2bb80" d="M16 302 24 286 26 304 44 323 28 318Z"/>
+    <path fill="#edac70" d="M344 304 329 318 306 330 328 309 341 290Z"/>
+    <path fill="#f9c986" d="M324 21 344 52 334 45 319 28Z"/>
+    <path fill="#cf8653" d="M344 52 330 39 337 49 329 48Z"/>
+    <path fill="#fff0c8" d="M16 296 30 308 23 298Z"/>
+  </g>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="64" viewBox="0 0 200 64">
+  <title>Steinbutton · Licht und Schatten · 9-Slice 24 px</title>
+  <defs>
+    <linearGradient id="face" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#fff" stop-opacity=".10"/>
+      <stop offset=".5" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#180913" stop-opacity=".13"/>
+    </linearGradient>
+  </defs>
+  <g id="Sockel" fill="#130810">
+    <path opacity=".56" d="M0 45 14 56H185L200 43V64H0Z"/>
+    <path opacity=".35" d="M0 39 14 54 18 64 0 64Z"/>
+    <path opacity=".32" d="M180 64 194 43 200 43 200 64Z"/>
+  </g>
+  <g id="Flaeche">
+    <path fill="url(#face)" d="M7 17 18 6H181L193 16V40L182 51H18L7 40Z"/>
+    <path fill="#fff" opacity=".045" d="M7 17 18 6 22 6 12 23 7 28Z"/>
+  </g>
+  <g id="Licht" fill="#fff">
+    <path opacity=".38" d="M0 0H200V17L181 6H18L0 21Z"/>
+    <path opacity=".24" d="M0 21 18 6 7 17V40L0 45Z"/>
+    <path opacity=".35" d="M4 13 14 2 22 0 18 6Z"/>
+    <path opacity=".33" d="M18 0H179L183 2 23 2Z"/>
+    <path opacity=".18" d="M0 18 4 13 2 40 0 45Z"/>
+    <path opacity=".3" d="M181 6 185 0 196 10Z"/>
+    <path opacity=".15" d="M181 6 200 17 193 16Z"/>
+    <path opacity=".1" d="M193 16 200 17V43L193 40Z"/>
+  </g>
+  <g id="Schatten" fill="#120714">
+    <path opacity=".21" d="M0 45 7 40 18 51H182L193 40 200 43 185 56H14Z"/>
+    <path opacity=".28" d="M0 45 7 40 14 56Z"/>
+    <path opacity=".23" d="M182 51 193 40 185 56Z"/>
+    <path opacity=".16" d="M196 10 200 17 200 43 197 39Z"/>
+  </g>
+  <path id="Reflex" fill="#fff" opacity=".19" d="M14 56 18 54H182L185 56Z"/>
+</svg>

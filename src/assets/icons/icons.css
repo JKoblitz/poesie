@@ -1,0 +1,32 @@
+.icon {
+  display: inline-block;
+  flex: none;
+  width: 1.2em;
+  height: 1.2em;
+  vertical-align: -.2em;
+  background-color: currentColor;
+  -webkit-mask: var(--icon) center / contain no-repeat;
+  mask: var(--icon) center / contain no-repeat;
+}
+
+.icon-zeit { --icon: url("zeit.svg"); }
+.icon-rechts { --icon: url("rechts.svg"); }
+.icon-oben { --icon: url("oben.svg"); }
+.icon-unten { --icon: url("unten.svg"); }
+.icon-mischen { --icon: url("mischen.svg"); }
+.icon-revanche { --icon: url("revanche.svg"); }
+.icon-stift { --icon: url("stift.svg"); }
+.icon-teams { --icon: url("teams.svg"); }
+.icon-alle { --icon: url("alle.svg"); }
+.icon-paar { --icon: url("paar.svg"); }
+.icon-endlos { --icon: url("endlos.svg"); }
+.icon-plus { --icon: url("plus.svg"); }
+.icon-play { --icon: url("play.svg"); }
+.icon-regeln { --icon: url("regeln.svg"); }
+.icon-doppeltippen { --icon: url("doppeltippen.svg"); }
+.icon-zurueck { --icon: url("zurueck.svg"); }
+.icon-minus { --icon: url("minus.svg"); }
+.icon-wechsel { --icon: url("wechsel.svg"); }
+.icon-menue { --icon: url("menue.svg"); }
+.icon-rueckgaengig { --icon: url("rueckgaengig.svg"); }
+.icon-haken { --icon: url("haken.svg"); }

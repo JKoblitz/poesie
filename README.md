@@ -1,10 +1,14 @@
 # Poesie für Höhlenmenschen
 
-Mobile Wortvorschau für den eigenen Wortschatz. Python 3.10+ genügt.
+[Designmanifest](DESIGN.md)
+
+Mobiles Wortspiel für Teams ab vier Personen sowie „Alle gegen alle“ und „Zusammen“ ab zwei Personen. Jede Person erklärt 90 Sekunden lang. Optionale Erzählaufgaben wechseln jede Runde.
+
+Spielstand, Kartenstapel und gemeinsame Rekorde bleiben in IndexedDB im jeweiligen Browserprofil. Das Löschen der Websitedaten setzt sie zurück. Beim Tabwechsel läuft die Zeit weiter. Über das Menü lässt sich der Zug pausieren.
 
 ## Lokal starten
 
-Im Projektordner ausführen und [die Vorschau](http://localhost:8000/) öffnen.
+Im Projektordner ausführen und [das Spiel](http://127.0.0.1:8000/) öffnen.
 
 ```sh
 python3 -m http.server 8000 --bind 127.0.0.1 --directory src
@@ -12,7 +16,9 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory src
 
 ## Ordnerstruktur
 
-- `src/index.html` und `src/app/` enthalten die mobile Vorschau.
+- `src/index.html` und `src/app/` enthalten das Spiel. Vue 3.5.24 liegt mit MIT-Lizenz in `src/app/vendor/`. Ein Build ist nicht erforderlich.
+- `src/woerter.html` öffnet die separate Wortvorschau.
+- `tests/game.test.mjs` prüft die Spielregeln mit `node --test tests/game.test.mjs`.
 - `src/data/words.json` ist die gemeinsame Wortliste für die lokale App und GitHub Pages.
 - `src/vocabulary/` enthält Python-Skripte, Tests und kleine Wortlisten.
 - `work/` enthält nur lokale Arbeitsdaten. Git ignoriert diesen Ordner. Die App läuft ohne ihn.
@@ -50,4 +56,4 @@ Ohne Paketinstallation erzeugt `python3 src/vocabulary/filter_words.py --offline
 
 ## GitHub Pages
 
-Im Repository unter Settings → Pages → Build and deployment → Source die Option GitHub Actions wählen. Der Workflow in `.github/workflows/pages.yml` läuft bei Push auf main oder manuell über Actions. Er veröffentlicht ausschließlich die Startseite, JS, CSS und die geprüfte Wortliste. Die App verwendet relative URLs und funktioniert daher auch unter /poesie/. Vue und npm sind für die Vorschau nicht erforderlich.
+Im Repository unter Settings → Pages → Build and deployment → Source die Option GitHub Actions wählen. Der Workflow in `.github/workflows/pages.yml` läuft bei Push auf main oder manuell über Actions. Er veröffentlicht Spiel, Wortvorschau, lokale Assets und die geprüfte Wortliste. Die App verwendet relative URLs und funktioniert daher auch unter /poesie/. Vue und npm sind für die Vorschau nicht erforderlich.

@@ -1,0 +1,20 @@
+.steinplatte {
+  box-sizing: border-box;
+  min-width: 112px;
+  min-height: 112px;
+  position: relative;
+  isolation: isolate;
+  padding: 32px 26px 42px;
+  color: #381e17;
+}
+
+.steinplatte::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  border: 56px solid transparent;
+  border-image: url("steinplatte.svg") 56 fill / 56px stretch;
+  filter: drop-shadow(0 6px 3px #210e0b66);
+}

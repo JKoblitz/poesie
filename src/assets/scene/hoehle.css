@@ -1,0 +1,30 @@
+/* Gleicher Bildmaßstab für Decke, Boden und Feuer. Die Wand füllt die Lücke. */
+.hoehle {
+  box-sizing: border-box;
+  position: relative;
+  isolation: isolate;
+  container-type: inline-size;
+  background: #3a1c21;
+  color: #ffefd2;
+}
+.hoehle::before, .hoehle::after {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  pointer-events: none;
+  z-index: -1;
+}
+.hoehle::before {
+  top: 0;
+  height: min(112cqw, 60%);
+  background: url(hoehle.webp) center top / 100% auto no-repeat;
+  mask-image: linear-gradient(black 58%, transparent);
+}
+.hoehle::after {
+  bottom: 0;
+  height: min(98cqw, 52%);
+  background: var(--feuer, url(lagerfeuer.webp)) center bottom 6cqw / 48% auto no-repeat,
+              url(hoehle.webp) center bottom / 100% auto no-repeat;
+  mask-image: linear-gradient(transparent, black 44%);
+}
+.hoehle.ohne-feuer { --feuer: none; }

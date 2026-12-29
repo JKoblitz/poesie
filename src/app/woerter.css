@@ -1,0 +1,29 @@
+* { box-sizing: border-box }
+body {
+  margin: 0;
+  background: #f3e7d0;
+  color: #30241f;
+  font-size: 1rem;
+  display: grid;
+  place-items: center;
+  min-height: 100svh;
+}
+main { width: min(91vw, 29rem); text-align: center; padding: 2rem 0 }
+header { display: flex; gap: .8rem; align-items: center; justify-content: center }
+h1 { margin: 0; font-size: 1.6rem; line-height: 1.1; text-align: left }
+section {
+  margin: 2rem 0 1.5rem;
+  padding: clamp(2rem, 7vh, 5rem) 1rem;
+  background: #fffaf0;
+  border: 2px solid;
+  border-radius: 22px 35px 20px 30px;
+  box-shadow: 0 5px #30241f;
+}
+small { text-transform: uppercase; letter-spacing: .14em; font-weight: 700; color: #994027 }
+strong { display: block; margin-top: .6rem; font: 700 min(9vw, 3rem)/1.1 var(--font-text); overflow-wrap: anywhere }
+#compound { font-size: min(7vw, 2.2rem) }
+section div { color: #c45029; margin: 1.4rem 0; font-size: 1.5rem }
+button { width: 100%; background: #913819; color: white; font-size: 1.35rem; padding: 1rem; border: 0; border-radius: 1rem; cursor: pointer }
+button span { float: right }
+button:active { transform: translateY(2px) }
+footer { margin-top: 1rem; font-size: .85rem }
