@@ -40,7 +40,24 @@ def lexicon(rows, trusted=()):
     return nouns, forms
 
 
+# Das Fugen-s gehört hier nicht zum zweiten Wort. Die üblichen
+# Plural- und Genitivformen reichen für diese Zerlegungen nicht aus.
+CURATED_SPLITS = {
+    "Arbeitstier": ("Arbeit", "Tier"),
+    "Aussichtsturm": ("Aussicht", "Turm"),
+    "Gesundheitsamt": ("Gesundheit", "Amt"),
+    "Gewohnheitstier": ("Gewohnheit", "Tier"),
+    "Ordnungsamt": ("Ordnung", "Amt"),
+    "Realitätscheck": ("Realität", "Check"),
+}
+
+
 def splits(word, nouns, forms):
+    if word in CURATED_SPLITS:
+        left, right = CURATED_SPLITS[word]
+        if left in nouns and right in nouns:
+            yield left, right
+        return
     for i in range(2, len(word) - 1):
         stem, right = word[:i], word[i:].capitalize()
         if right not in nouns:
@@ -87,12 +104,13 @@ def select(groups, nouns, forms, frequency, min_base=3.5, min_solution=2.0, know
         if frequency and min(frequency(left), frequency(right)) < min_base:
             counts["seltener Bestandteil"] += 1
             continue
-        # Bevorzuge den ersten Bestandteil, sofern er vorgeschlagen wurde.
-        base = next((part for part in (left, right) if part in bases), None)
-        if not base:
+        matching = {left, right} & bases
+        if not matching:
             counts["unpassendes Grundwort"] += 1
             continue
-        selected[base].append(word)
+        for base in matching:
+            selected[base].append(word)
+            counts["Wortpaare"] += 1
         counts["eindeutige Lösungen"] += 1
     return [{"word": k, "variants": selected[k]} for k in sorted(selected)], counts
 

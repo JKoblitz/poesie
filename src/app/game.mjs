@@ -55,13 +55,29 @@ export function side(g, id) {
   return g.mode === 'teams' ? Number(id >= Math.ceil(g.players.length / 2))
     : g.mode === 'pair' ? 0 : id
 }
-export function draw(deck, cards) {
-  if (!deck.queue.length) {
-    deck.queue = shuffle(cards)
-    if (deck.queue.length > 1 && deck.queue.at(-1).variant === deck.last) {
-      deck.queue.unshift(deck.queue.pop())
-    }
+// Pro Durchgang erscheint jede Lösung einmal, mit zufälligem ersten Grundwort.
+export function shuffledPairs(cards, last) {
+  const groups = new Map()
+  for (const card of cards) {
+    if (!groups.has(card.variant)) groups.set(card.variant, [])
+    groups.get(card.variant).push(card)
   }
+  const rounds = []
+  for (const group of groups.values()) {
+    shuffle(group).forEach((card, i) => (rounds[i] ??= []).push(card))
+  }
+  const queue = []
+  for (const round of rounds) {
+    const batch = shuffle(round)
+    if (batch.length > 1 && batch[0].variant === last) batch.push(batch.shift())
+    last = batch.at(-1).variant
+    queue.push(...batch)
+  }
+  return queue.reverse()
+}
+
+export function draw(deck, cards) {
+  if (!deck.queue.length) deck.queue = shuffledPairs(cards, deck.last)
   const card = deck.queue.pop()
   deck.last = card.variant
   return card

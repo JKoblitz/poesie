@@ -23,8 +23,13 @@ class FilterTests(unittest.TestCase):
                   {"word": "Boot", "variants": ["Hausboot"]},
                   {"word": "Haus", "variants": ["Hausboot", "Hausboot"]}]
         result, counts = select(groups, self.nouns, self.forms, None)
-        self.assertEqual(result, [{"word": "Haus", "variants": ["Hausboot"]}])
+        self.assertEqual(result, groups[1:2] + [{"word": "Haus", "variants": ["Hausboot"]}])
         self.assertEqual(counts["identische Paare"], 1)
+
+    def test_fugen_s(self):
+        groups = [{"word": w, "variants": ["Aussichtsturm"]} for w in ("Aussicht", "Sturm", "Turm")]
+        result, _ = select(groups, {"Aussicht", "Sturm", "Turm", "Aussichtsturm"}, {}, None)
+        self.assertEqual([g["word"] for g in result], ["Aussicht", "Turm"])
 
     def test_attested_links_and_ambiguity(self):
         groups = [{"word": "Hund", "variants": ["Hundehütte", "Hundshütte"]},

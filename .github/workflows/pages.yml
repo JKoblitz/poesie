@@ -21,12 +21,14 @@ jobs:
       - name: Spiel und Wortvorschau zusammenstellen
         run: |
           mkdir -p dist/data
-          cp src/index.html src/woerter.html dist/
+          cp src/index.html src/woerter.html src/manifest.webmanifest dist/
           cp -R src/app dist/app
           cp src/data/words.json dist/data/
           cp -R src/assets dist/assets
           test -s dist/app/vendor/vue.js
           test -s dist/assets/branding/logo.webp
+          test -s dist/assets/branding/apple-touch-icon.png
+          node -e "for (const icon of JSON.parse(require('fs').readFileSync('dist/manifest.webmanifest', 'utf8')).icons) require('fs').accessSync('dist/' + icon.src)"
           node --check --input-type=module < dist/app/main.js
           node --check --input-type=module < dist/app/store.js
       - uses: actions/upload-pages-artifact@v5

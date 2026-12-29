@@ -15,9 +15,10 @@ def distribute(groups, size=100, seed=42):
     seen = set()
     for group in groups:
         for solution in group["variants"]:
-            if solution in seen:
-                raise ValueError(f"Doppelte Lösung: {solution}")
-            seen.add(solution)
+            pair = (group["word"], solution)
+            if pair in seen:
+                raise ValueError(f"Doppeltes Wortpaar: {pair[0]} → {solution}")
+            seen.add(pair)
             by_word.setdefault(group["word"], []).append(solution)
     if not seen:
         raise ValueError("Keine Wortpaare gefunden.")

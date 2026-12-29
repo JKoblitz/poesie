@@ -4,6 +4,7 @@ import unittest
 from pathlib import Path
 
 from combine import combine
+from chunk_words import distribute
 from generate import HERE, generate, read_words
 
 
@@ -33,5 +34,10 @@ class VocabularyTests(unittest.TestCase):
         rows = [{"word": "Haus", "variants": ["Hausboot"]},
                 {"word": "Haus", "variants": ["Baumhaus"]}]
         self.assertEqual(combine(rows), [{"word": "Haus", "variants": ["Hausboot", "Baumhaus"]}])
-        with self.assertRaises(ValueError):
-            combine(rows + [{"word": "Boot", "variants": ["Hausboot"]}])
+        rows.append({"word": "Boot", "variants": ["Hausboot"]})
+        chunks = distribute(rows, size=1)
+        self.assertEqual(len(chunks), 3)
+        self.assertEqual(combine(chunks[0] + chunks[1] + chunks[2])[0], rows[2])
+        for operation in (combine, distribute):
+            with self.assertRaises(ValueError):
+                operation(rows + rows[:1])

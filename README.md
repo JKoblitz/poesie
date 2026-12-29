@@ -14,6 +14,10 @@ Im Projektordner ausführen und [das Spiel](http://127.0.0.1:8000/) öffnen.
 python3 -m http.server 8000 --bind 127.0.0.1 --directory src
 ```
 
+## Auf dem iPhone
+
+Die veröffentlichte Startseite in Safari öffnen. Über „Teilen“ → „Zu Home-Bildschirm hinzufügen“ die Option „Als Web-App öffnen“ aktivieren und „Hinzufügen“ wählen. Zum Laden der App wird weiterhin eine Internetverbindung benötigt.
+
 ## Ordnerstruktur
 
 - `src/index.html` und `src/app/` enthalten das Spiel. Vue 3.5.24 liegt mit MIT-Lizenz in `src/app/vendor/`. Ein Build ist nicht erforderlich.
@@ -27,7 +31,7 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory src
 
 Die freigegebenen Paare jedes Pakets liegen in `work/chunks/playable/chunk-*.json`, die Bewertungen in `work/chunks/reviewed/`. Die ursprünglichen Pakete liegen direkt unter `work/chunks/`. Die alte Testliste liegt in `work/archive/`.
 
-Zum Aktualisieren alle freigegebenen Pakete lokal bereithalten. Der folgende Befehl ersetzt die gesamte Spieldatei. Bei doppelten Lösungen oder leerer Auswahl bricht er vor dem Schreiben ab.
+Zum Aktualisieren alle freigegebenen Pakete lokal bereithalten. Der folgende Befehl ersetzt die gesamte Spieldatei. Bei identischen Wortpaaren oder leerer Auswahl bricht er vor dem Schreiben ab.
 
 ```sh
 python3 src/vocabulary/combine.py
@@ -48,7 +52,7 @@ Das erste Skript lädt bei Bedarf `work/nouns.csv` und schreibt `work/candidates
 
 Für kleine Testlisten schreibt `python3 src/vocabulary/generate.py` standardmäßig nach `work/sample.json`. Eigene TXT- oder CSV-Dateien können als erstes Argument übergeben werden.
 
-uv installiert wordfreq beim ersten Lauf in einer separaten Umgebung. Die Ausgabe `work/filtered.json` enthält pro Lösungswort höchstens ein Grundwort. Die Zipf-Grenzen lassen sich mit `--min-base 3.5` (beide Bestandteile) und `--min-solution 2.0` (Lösung) anpassen. Höhere Werte filtern strenger. Häufigkeit ist nur ein Näherungswert für Bekanntheit.
+uv installiert wordfreq beim ersten Lauf in einer separaten Umgebung. In `work/filtered.json` können beide Bestandteile einer Lösung als Grundwort vorkommen. „Baum → Baumhaus“ und „Haus → Baumhaus“ zählen als zwei verschiedene Karten. Die Zipf-Grenzen lassen sich mit `--min-base 3.5` (beide Bestandteile) und `--min-solution 2.0` (Lösung) anpassen. Höhere Werte filtern strenger. Häufigkeit ist nur ein Näherungswert für Bekanntheit.
 
 Der Filter nutzt gewöhnliche Substantive und die eigene Startliste als vertrauenswürdige Ergänzung. Unter drei Buchstaben bleiben nur Ei, Öl und Po. Lösungen dürfen höchstens 16 Zeichen haben. Bei gleicher Trennstelle gewinnt eine direkte Zusammensetzung vor einer gebeugten Form. Fugen werden anhand von Plural und Genitiv geprüft. Mehrdeutige Trennstellen werden verworfen. Dadurch können auch gute Paare verloren gehen.
 

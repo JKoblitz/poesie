@@ -11,9 +11,10 @@ def combine(rows):
     seen = set()
     for row in rows:
         for solution in row["variants"]:
-            if solution in seen:
-                raise ValueError(f"Doppelte Lösung: {solution}")
-            seen.add(solution)
+            pair = (row["word"], solution)
+            if pair in seen:
+                raise ValueError(f"Doppeltes Wortpaar: {pair[0]} → {solution}")
+            seen.add(pair)
             groups[row["word"]].append(solution)
     if not groups:
         raise ValueError("Keine spielbaren Wörter gefunden.")

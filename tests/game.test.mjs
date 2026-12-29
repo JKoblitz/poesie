@@ -99,3 +99,17 @@ test('Offene Karte bleibt auch ohne vorherige Wertung einmalig korrigierbar',()=
   assert.equal(g.turns[0].points,1)
   assert.equal(g.card,null)
 })
+
+test('Beide Grundwörter kommen vor, die Lösungen verteilen sich auf zwei Durchgänge',()=>{
+  const cards=[
+    {word:'Baum',variant:'Baumhaus'}, {word:'Haus',variant:'Baumhaus'},
+    {word:'Boot',variant:'Hausboot'}, {word:'Haus',variant:'Hausboot'},
+    {word:'Haus',variant:'Wohnhaus'}
+  ]
+  const deck={queue:[],last:'Hausboot'}
+  const draws=cards.map(()=>draw(deck,cards))
+  assert.notEqual(draws[0].variant,'Hausboot')
+  assert.equal(new Set(draws.slice(0,3).map(c=>c.variant)).size,3)
+  assert.notEqual(draws[2].variant,draws[3].variant)
+  assert.deepEqual(new Set(draws),new Set(cards))
+})

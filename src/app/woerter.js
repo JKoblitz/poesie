@@ -1,3 +1,5 @@
+import {draw} from './game.mjs'
+
 const button = document.querySelector('button')
 const status = document.querySelector('#status')
 
@@ -5,25 +7,15 @@ async function start() {
   const response = await fetch('./data/words.json')
   if (!response.ok) throw new Error(response.statusText)
   const groups = await response.json()
-  // Ein Kompositum kann unter beiden Bestandteilen stehen. Nur einmal ziehen.
-  const entries = new Map()
-  for (const { word, variants } of groups) {
-    for (const variant of variants) {
-      if (!entries.has(variant)) entries.set(variant, [])
-      entries.get(variant).push(word)
-    }
-  }
-  if (!entries.size) throw new Error('Wortliste leer')
+  const cards = groups.flatMap(({word, variants}) => variants.map(variant => ({word, variant})))
+  if (!cards.length) throw new Error('Wortliste leer')
 
-  let remaining = []
+  const deck = {queue: []}
   function next() {
-    if (!remaining.length) remaining = [...entries.keys()]
-    const index = Math.floor(Math.random() * remaining.length)
-    const [compound] = remaining.splice(index, 1)
-    const words = entries.get(compound)
-    document.querySelector('#word').textContent = words[Math.floor(Math.random() * words.length)]
-    document.querySelector('#compound').textContent = compound
-    status.textContent = `${entries.size - remaining.length} von ${entries.size}`
+    const {word, variant} = draw(deck, cards)
+    document.querySelector('#word').textContent = word
+    document.querySelector('#compound').textContent = variant
+    status.textContent = `${cards.length - deck.queue.length} von ${cards.length}`
   }
   next()
   button.addEventListener('click', next)

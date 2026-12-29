@@ -8,6 +8,8 @@
 - Jedes Gerät spielt unabhängig. Pro Browserprofil speichert die App die aktuelle Partie in IndexedDB, ohne Konto oder Server. Nach jeder Aktion sichert sie Spielphase, Namen, Reihenfolge, Kartenstapel, aktuelle Karte, Zeit und Wertungen samt Korrekturen. Die Worthistorie überdauert einzelne Partien.
 - Ein Tabwechsel verdeckt die Wörter. Die Uhr läuft bis zum gespeicherten Endzeitpunkt weiter. Nach dem Wiederöffnen erscheint entweder **Weiter aufdecken** mit Restzeit oder die Zugbilanz.
 
+**Zwei Karten pro zusammengesetztem Wort** sind möglich. „Baum → Baumhaus“ und „Haus → Baumhaus“ zählen getrennt. Der erste Durchgang mischt alle Lösungen mit je einem zufällig gewählten Grundwort. Der zweite bringt die übrigen Paare. Danach wird neu gemischt.
+
 ## Einrichten
 
 Personenzahl wählen, Namen bei Bedarf ändern, Modus und Rundenzahl festlegen. **1, 2, 3, eigene Anzahl oder endlos**. Eine Runde umfasst genau einen Zug pro Person. Fünf Personen und zwei Runden ergeben zehn Züge.
