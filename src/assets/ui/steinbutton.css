@@ -17,18 +17,26 @@
   touch-action: manipulation;
   transition: transform 90ms, filter 90ms;
 }
-.steinbutton::before {
+.steinbutton::before, .steinbutton::after {
   content: "";
   position: absolute;
   inset: 0;
   pointer-events: none;
-  z-index: -1;
+  clip-path: polygon(0 13px, 5px 4px, 12px 0, calc(100% - 13px) 0,
+    calc(100% - 4px) 4px, 100% 13px, 100% calc(100% - 13px),
+    calc(100% - 4px) calc(100% - 4px), calc(100% - 13px) 100%,
+    12px 100%, 4px calc(100% - 4px), 0 calc(100% - 13px));
+}
+.steinbutton::before {
+  z-index: -2;
   background: var(--stein);
+}
+/* Die Grafik mischt sich innerhalb des isolierten Buttons nur mit der Steinfarbe. */
+.steinbutton::after {
+  z-index: -1;
   border: 24px solid transparent;
   border-image: url("steinbutton.svg") 24 fill / 24px stretch;
-  clip-path: polygon(0 17px, 14px 2px, 21px 0, calc(100% - 15px) 0,
-    100% 15px, 100% calc(100% - 15px), calc(100% - 15px) 100%,
-    17px 100%, 0 calc(100% - 13px));
+  mix-blend-mode: multiply;
 }
 .steinbutton.ton { --stein: #8d3926; }
 .steinbutton.sand { --stein: #f2bf88; --schrift: #402014; text-shadow: none; }
@@ -41,7 +49,8 @@
   transform: translateY(4px);
   filter: brightness(.9) drop-shadow(0 1px 1px #210e0b66);
 }
-.steinbutton:active:enabled::before, .steinbutton.gedrueckt::before { bottom: 4px; }
+.steinbutton:is(:active:enabled, .gedrueckt)::before,
+.steinbutton:is(:active:enabled, .gedrueckt)::after { bottom: 4px; }
 .steinbutton:disabled { filter: grayscale(.85); opacity: .63; cursor: default; }
 @media (prefers-reduced-motion: reduce) {
   .steinbutton { transition: none; }

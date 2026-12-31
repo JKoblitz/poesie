@@ -50,13 +50,13 @@ Die ganze Steintafel folgt dem Finger. Der passende Punkteknopf leuchtet auf, bi
 
 ## Skalierbare Steinplatten
 
-Eine SVG für alle Größen. Das 9-Slice-Raster der [Vorlage](src/assets/ui/steinplatte.svg) hat bei 360 × 360 px Hilfslinien auf beiden Achsen bei 56 und 304 px. Markante Brüche sitzen in den festen Ecken. Die Kanten dehnen sich längs, die Mitte bleibt ruhig. Text, Trennlinien und Symbole liegen separat darüber. Die Höhe folgt dem Inhalt. Bei langen Teams scrollt die Seite.
+Eine SVG für alle Größen. Das 9-Slice-Raster der [Vorlage](src/assets/ui/steinplatte.svg) hat bei 360 × 360 px Hilfslinien auf beiden Achsen bei 56 und 304 px. Markante Brüche sitzen in den festen Ecken. Die Kanten dehnen sich längs, die Mitte bleibt ruhig. Text, Trennlinien und Symbole liegen separat darüber. Der Innenabstand beträgt seitlich 34 bis 40 px, oben 40 px und unten 48 px. Auf niedrigen Displays hat die Wortkarte oben 34 px und unten 38 px Platz. Die Höhe folgt dem Inhalt. Bei langen Teams scrollt die Seite.
 
 Größenprobe mit vier und zehn Personen (`design/steinplatte.html`, lokal) im Browser öffnen und Schnittlinien einblenden.
 
 ## Steinbuttons
 
-Die [SVG](src/assets/ui/steinbutton.svg) enthält nur halbtransparente Licht- und Schattenflächen. In Illustrator auf 200 × 64 px arbeiten, mit Hilfslinien bei x = 24 und 176 sowie y = 24 und 40. Zum Zeichnen eine farbige Ebene unterlegen und vor dem Export ausblenden. Die Zeichenfläche beim Export beibehalten.
+Die [SVG](src/assets/ui/steinbutton.svg) bleibt eine Graustufengrafik auf 200 × 64 px. Beim Illustrator-Export die Zeichenfläche mit festen Maßen beibehalten. Die 9-Slice-Schnittlinien liegen bei x = 24 und 176 sowie y = 24 und 40. Ecken bleiben fest, die Kanten wachsen längs und die Mitte in beide Richtungen. Die SVG liegt als `border-image` über der Grundfarbe. `mix-blend-mode: multiply` lässt Weiß in der Grundfarbe erscheinen und dunkelt graue Flächen ab.
 
 [CSS](src/assets/ui/steinbutton.css) bestimmt die Außenkontur, Steinfarbe (`--stein`), Textfarbe (`--schrift`) und Zustände. Petrol markiert die Hauptaktion, Rostrot die Nebenaktion, Sand eine neutrale Auswahl. Beim Drücken senkt sich der Stein um 4 px. Die Farbprobe (`design/buttons.html`, lokal) zeigt auch kleine Symbolbuttons.
 

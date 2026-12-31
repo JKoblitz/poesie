@@ -67,9 +67,9 @@ input[type=number]{width:86px}
 .urgent .icon{color:#ff594a;animation:pulse .6s infinite alternate}
 @keyframes pulse{to{transform:scale(1.24)}}
 .task{font-size:16px;max-width:98%;margin-top:5svh}
-.card{touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;transform:translateY(var(--dy));transition:transform .13s;display:grid;justify-items:center;align-content:space-evenly;min-height:43svh;padding:22px 23px 32px;gap:9px}
+.card{touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;transform:translateY(var(--dy));transition:transform .13s;display:grid;justify-items:center;align-content:space-evenly;min-height:43svh;container-type:inline-size;grid-template-columns:minmax(0,1fr);gap:9px}
 .card.dragging{transition:none;z-index:2}
-.card strong{font-size:min(14cqw,calc(125cqw / var(--letters)));font-stretch:90%;line-height:1.15}
+.card strong{font-size:min(19cqw,calc(165cqw / var(--letters)));font-stretch:90%;line-height:1.15}
 .card hr{margin:6px 0}
 .card button{min-width:104px;font:700 24px var(--font-text)}
 .highlight{--stein:#a74412;filter:drop-shadow(0 0 7px #ff9a08);transform:scale(1.12)}
@@ -106,7 +106,7 @@ input[type=number]{width:86px}
  .home .friends img{max-height:18svh}
  .play{padding-bottom:8svh}
  .task{margin-top:1svh}
- .card{padding-block:16px 27px}
+ .card{padding-block:34px 38px;gap:6px}
 }
 @media(prefers-reduced-motion:reduce){
  .urgent .icon,.flash{animation:none}
