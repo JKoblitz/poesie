@@ -9,6 +9,7 @@
 <meta name="apple-mobile-web-app-title" content="Poesie">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/branding/apple-touch-icon.png">
+<meta name="author" content="Julia Koblitz">
 <title>Poesie für Höhlenmenschen</title>
 <link rel="icon" href="assets/mascots/mammut-kopf.webp">
 <link rel="stylesheet" href="assets/fonts/fonts.css">
@@ -20,15 +21,18 @@
 <script type="module" src="app/main.js"></script>
 </head>
 <body>
+<noscript><a class="legal-link" href="rechtliches.html">Impressum &amp; Datenschutz</a></noscript>
 <main id="app" class="hoehle" v-cloak>
 <div v-if="warning" role="alert">{{warning}}</div>
 <article :class="screen" :inert="!!modal">
 <template v-if="screen==='home'">
   <img class="logo" src="assets/branding/logo.webp" alt="Poesie für Höhlenmenschen">
   <div class="friends"><img v-for="i in [0,1]" :src="pet(i,'start')" alt=""></div>
+  <p class="credit">Ein Spiel von Julia Koblitz</p>
   <button v-if="g" class="steinbutton big" @click="resume"><ico name="play"></ico>Fortsetzen</button>
   <button class="steinbutton big" :class="{ton:g}" :disabled="!ready" @click="view='setup'"><ico name="plus"></ico>Neues Spiel</button>
   <button class="steinbutton ton" @click="view='rules'"><ico name="regeln"></ico>Spielregeln</button>
+  <a class="legal-link" href="rechtliches.html">Impressum &amp; Datenschutz</a>
 </template>
 <template v-else-if="screen==='rules'">
   <header><button class="steinbutton ton symbol" aria-label="Zurück" @click="home"><ico name="zurueck"></ico></button><h1>Spielregeln</h1></header>

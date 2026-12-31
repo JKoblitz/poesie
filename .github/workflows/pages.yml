@@ -21,7 +21,7 @@ jobs:
       - name: Spiel und Wortvorschau zusammenstellen
         run: |
           mkdir -p dist/data
-          cp src/index.html src/woerter.html src/manifest.webmanifest dist/
+          cp src/index.html src/woerter.html src/rechtliches.html src/manifest.webmanifest dist/
           cp -R src/app dist/app
           cp src/data/words.json dist/data/
           cp -R src/assets dist/assets

@@ -27,12 +27,20 @@ header h1,.task,.clock{background:#391c1dda;border-radius:20px;text-shadow:0 2px
 header h1{max-width:calc(100% - 116px);font-size:clamp(21px,6cqw,32px)}
 .link{background:transparent;text-decoration:underline;border:none;font:500 17px var(--font-text);min-height:42px}
 .logo{width:100%;margin-top:auto;filter:drop-shadow(0 5px 3px #210e0b99)}
-.friends{display:flex;justify-content:center;width:100%;margin:0 auto auto;filter:drop-shadow(0 8px 4px #210e0baa)}
+.friends{display:flex;justify-content:center;width:100%;margin:0 auto;filter:drop-shadow(0 8px 4px #210e0baa)}
 .friends img{width:46%;min-width:0;object-fit:contain}
-.home{gap:clamp(6px,1.3svh,16px);padding-top:max(12svh,env(safe-area-inset-top));padding-bottom:38cqw}
+.home{gap:clamp(6px,1.3svh,16px);padding-top:max(8svh,env(safe-area-inset-top));padding-bottom:max(30cqw,env(safe-area-inset-bottom))}
 .home .logo{max-height:24svh;object-fit:contain}
 .home .friends img{max-height:23svh}
 .home .big{min-height:clamp(54px,8svh,80px)}
+.credit{margin:0 auto auto;font-size:17px;text-shadow:0 2px 3px #1c0809}
+.legal-link{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;background:#321819e6;border-radius:20px;color:#ffefd2;font-size:16px;text-underline-offset:3px}
+.legal{line-height:1.45}
+.legal header{margin-bottom:4cqw}
+.legal a{overflow-wrap:anywhere;text-underline-offset:3px}
+.legal .steinbutton{text-decoration:none}
+.legal address{font-style:normal}
+.legal h3{margin:1em 0 0;font-size:22px}
 .rules-text{text-align:left}
 .rules-text h2{margin:10px 0}
 .setup header,.names header,.rules header{margin-bottom:6cqw}
